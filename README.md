@@ -15,8 +15,9 @@
 [![](https://img.shields.io/badge/R-276dc3?logo=r&logoColor=white&style=for-the-badge)](https://www.r-project.org/)
 
 Currently working on:
-- Personality Quiz Maker using ShadCN & Next.js
-- Karaoke App using Flutter & [spleeter]([https://github.com/vuejs/vue](https://github.com/deezer/spleeter))
+- Measles trends dashboard using R and Shiny
+- Personality quiz maker using ShadCN & Next.js
+- Karaoke app using Flutter & [spleeter]([https://github.com/vuejs/vue](https://github.com/deezer/spleeter))
 
 <!--
 **awesomeosep/awesomeosep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
